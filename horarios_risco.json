@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-29T13:08:50",
+ "gerado_em": "2026-11-30T15:04:40",
  "base": "praias com efeito de maré comprovado (q<0.05, |rho|>=0.10)",
  "cidades": [
   {
@@ -10,14 +10,14 @@
    "limiar_p33": -0.22,
    "janelas": [
     {
-     "data": "2026-11-29",
-     "dow": "Dom",
-     "hora_baixamar": 12,
+     "data": "2026-11-30",
+     "dow": "Seg",
+     "hora_baixamar": 13,
      "inicio": null,
      "fim": null,
      "nivel_min": -0.07,
      "baixamar_real": {
-      "hora": 12,
+      "hora": 13,
       "nivel": -0.07
      },
      "no_pico": true,
@@ -25,33 +25,18 @@
      "atencao": false
     },
     {
-     "data": "2026-11-30",
-     "dow": "Seg",
-     "hora_baixamar": 13,
-     "inicio": null,
-     "fim": null,
-     "nivel_min": -0.06,
-     "baixamar_real": {
-      "hora": 13,
-      "nivel": -0.06
-     },
-     "no_pico": true,
-     "nivel_pico": -0.06,
-     "atencao": false
-    },
-    {
      "data": "2026-12-01",
      "dow": "Ter",
-     "hora_baixamar": 15,
+     "hora_baixamar": 14,
      "inicio": null,
      "fim": null,
-     "nivel_min": -0.05,
+     "nivel_min": -0.07,
      "baixamar_real": {
-      "hora": 15,
-      "nivel": -0.05
+      "hora": 14,
+      "nivel": -0.07
      },
      "no_pico": true,
-     "nivel_pico": -0.05,
+     "nivel_pico": -0.07,
      "atencao": false
     },
     {
@@ -72,12 +57,12 @@
     {
      "data": "2026-12-03",
      "dow": "Qui",
-     "hora_baixamar": 17,
+     "hora_baixamar": 16,
      "inicio": null,
      "fim": null,
      "nivel_min": -0.11,
      "baixamar_real": {
-      "hora": 17,
+      "hora": 16,
       "nivel": -0.11
      },
      "no_pico": true,
@@ -105,13 +90,28 @@
      "hora_baixamar": 18,
      "inicio": null,
      "fim": null,
-     "nivel_min": -0.31,
+     "nivel_min": -0.34,
      "baixamar_real": {
       "hora": 18,
-      "nivel": -0.31
+      "nivel": -0.34
      },
      "no_pico": false,
-     "nivel_pico": -0.12,
+     "nivel_pico": -0.14,
+     "atencao": false
+    },
+    {
+     "data": "2026-12-06",
+     "dow": "Dom",
+     "hora_baixamar": 19,
+     "inicio": null,
+     "fim": null,
+     "nivel_min": -0.37,
+     "baixamar_real": {
+      "hora": 19,
+      "nivel": -0.39
+     },
+     "no_pico": false,
+     "nivel_pico": -0.09,
      "atencao": false
     }
    ]
@@ -123,21 +123,6 @@
    ],
    "limiar_p33": -0.21,
    "janelas": [
-    {
-     "data": "2026-11-29",
-     "dow": "Dom",
-     "hora_baixamar": 12,
-     "inicio": null,
-     "fim": null,
-     "nivel_min": -0.07,
-     "baixamar_real": {
-      "hora": 12,
-      "nivel": -0.07
-     },
-     "no_pico": true,
-     "nivel_pico": -0.07,
-     "atencao": false
-    },
     {
      "data": "2026-11-30",
      "dow": "Seg",
@@ -159,13 +144,13 @@
      "hora_baixamar": 15,
      "inicio": null,
      "fim": null,
-     "nivel_min": -0.06,
+     "nivel_min": -0.08,
      "baixamar_real": {
       "hora": 15,
-      "nivel": -0.06
+      "nivel": -0.08
      },
      "no_pico": true,
-     "nivel_pico": -0.06,
+     "nivel_pico": -0.08,
      "atencao": false
     },
     {
@@ -174,24 +159,24 @@
      "hora_baixamar": 16,
      "inicio": null,
      "fim": null,
-     "nivel_min": -0.1,
+     "nivel_min": -0.09,
      "baixamar_real": {
       "hora": 16,
-      "nivel": -0.1
+      "nivel": -0.09
      },
      "no_pico": true,
-     "nivel_pico": -0.1,
+     "nivel_pico": -0.09,
      "atencao": false
     },
     {
      "data": "2026-12-03",
      "dow": "Qui",
-     "hora_baixamar": 17,
+     "hora_baixamar": 16,
      "inicio": null,
      "fim": null,
      "nivel_min": -0.09,
      "baixamar_real": {
-      "hora": 17,
+      "hora": 16,
       "nivel": -0.09
      },
      "no_pico": true,
@@ -204,10 +189,10 @@
      "hora_baixamar": 17,
      "inicio": null,
      "fim": null,
-     "nivel_min": -0.17,
+     "nivel_min": -0.16,
      "baixamar_real": {
       "hora": 17,
-      "nivel": -0.17
+      "nivel": -0.16
      },
      "no_pico": true,
      "nivel_pico": -0.08,
@@ -219,13 +204,28 @@
      "hora_baixamar": 18,
      "inicio": null,
      "fim": null,
-     "nivel_min": -0.31,
+     "nivel_min": -0.34,
      "baixamar_real": {
       "hora": 18,
-      "nivel": -0.31
+      "nivel": -0.34
      },
      "no_pico": false,
-     "nivel_pico": -0.11,
+     "nivel_pico": -0.14,
+     "atencao": false
+    },
+    {
+     "data": "2026-12-06",
+     "dow": "Dom",
+     "hora_baixamar": 19,
+     "inicio": null,
+     "fim": null,
+     "nivel_min": -0.37,
+     "baixamar_real": {
+      "hora": 19,
+      "nivel": -0.4
+     },
+     "no_pico": false,
+     "nivel_pico": -0.09,
      "atencao": false
     }
    ]

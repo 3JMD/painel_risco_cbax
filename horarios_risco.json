@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T13:03:43",
+ "gerado_em": "2026-12-06T13:05:06",
  "base": "praias com efeito de maré comprovado (q<0.05, |rho|>=0.10)",
  "cidades": [
   {
@@ -10,33 +10,18 @@
    "limiar_p33": -0.22,
    "janelas": [
     {
-     "data": "2026-12-05",
-     "dow": "Sáb",
-     "hora_baixamar": 18,
-     "inicio": null,
-     "fim": null,
-     "nivel_min": -0.29,
-     "baixamar_real": {
-      "hora": 18,
-      "nivel": -0.29
-     },
-     "no_pico": false,
-     "nivel_pico": -0.11,
-     "atencao": false
-    },
-    {
      "data": "2026-12-06",
      "dow": "Dom",
      "hora_baixamar": 19,
      "inicio": null,
      "fim": null,
-     "nivel_min": -0.43,
+     "nivel_min": -0.42,
      "baixamar_real": {
       "hora": 19,
-      "nivel": -0.47
+      "nivel": -0.45
      },
      "no_pico": false,
-     "nivel_pico": -0.14,
+     "nivel_pico": -0.13,
      "atencao": false
     },
     {
@@ -45,13 +30,13 @@
      "hora_baixamar": 19,
      "inicio": null,
      "fim": null,
-     "nivel_min": -0.36,
+     "nivel_min": -0.38,
      "baixamar_real": {
       "hora": 19,
-      "nivel": -0.45
+      "nivel": -0.47
      },
      "no_pico": false,
-     "nivel_pico": -0.04,
+     "nivel_pico": -0.05,
      "atencao": false
     },
     {
@@ -63,10 +48,124 @@
      "nivel_min": -0.32,
      "baixamar_real": {
       "hora": 8,
-      "nivel": -0.28
+      "nivel": -0.29
      },
      "no_pico": false,
      "nivel_pico": 0.05,
+     "atencao": false
+    },
+    {
+     "data": "2026-12-09",
+     "dow": "Qua",
+     "hora_baixamar": 9,
+     "inicio": null,
+     "fim": null,
+     "nivel_min": -0.23,
+     "baixamar_real": {
+      "hora": 9,
+      "nivel": -0.23
+     },
+     "no_pico": false,
+     "nivel_pico": 0.08,
+     "atencao": false
+    },
+    {
+     "data": "2026-12-10",
+     "dow": "Qui",
+     "hora_baixamar": 9,
+     "inicio": null,
+     "fim": null,
+     "nivel_min": -0.22,
+     "baixamar_real": {
+      "hora": 9,
+      "nivel": -0.22
+     },
+     "no_pico": false,
+     "nivel_pico": -0.02,
+     "atencao": false
+    },
+    {
+     "data": "2026-12-11",
+     "dow": "Sex",
+     "hora_baixamar": 10,
+     "inicio": null,
+     "fim": null,
+     "nivel_min": -0.2,
+     "baixamar_real": {
+      "hora": 10,
+      "nivel": -0.2
+     },
+     "no_pico": true,
+     "nivel_pico": -0.11,
+     "atencao": false
+    },
+    {
+     "data": "2026-12-12",
+     "dow": "Sáb",
+     "hora_baixamar": 10,
+     "inicio": null,
+     "fim": null,
+     "nivel_min": -0.16,
+     "baixamar_real": {
+      "hora": 10,
+      "nivel": -0.16
+     },
+     "no_pico": true,
+     "nivel_pico": -0.12,
+     "atencao": false
+    }
+   ]
+  },
+  {
+   "cidade": "Rio de Janeiro",
+   "praias": [
+    "PEDRA DO PONTAL"
+   ],
+   "limiar_p33": -0.21,
+   "janelas": [
+    {
+     "data": "2026-12-06",
+     "dow": "Dom",
+     "hora_baixamar": 19,
+     "inicio": null,
+     "fim": null,
+     "nivel_min": -0.42,
+     "baixamar_real": {
+      "hora": 19,
+      "nivel": -0.46
+     },
+     "no_pico": false,
+     "nivel_pico": -0.13,
+     "atencao": false
+    },
+    {
+     "data": "2026-12-07",
+     "dow": "Seg",
+     "hora_baixamar": 19,
+     "inicio": null,
+     "fim": null,
+     "nivel_min": -0.37,
+     "baixamar_real": {
+      "hora": 19,
+      "nivel": -0.47
+     },
+     "no_pico": false,
+     "nivel_pico": -0.05,
+     "atencao": false
+    },
+    {
+     "data": "2026-12-08",
+     "dow": "Ter",
+     "hora_baixamar": 8,
+     "inicio": null,
+     "fim": null,
+     "nivel_min": -0.3,
+     "baixamar_real": {
+      "hora": 8,
+      "nivel": -0.29
+     },
+     "no_pico": false,
+     "nivel_pico": 0.06,
      "atencao": false
     },
     {
@@ -81,120 +180,6 @@
       "nivel": -0.22
      },
      "no_pico": false,
-     "nivel_pico": 0.08,
-     "atencao": false
-    },
-    {
-     "data": "2026-12-10",
-     "dow": "Qui",
-     "hora_baixamar": 9,
-     "inicio": null,
-     "fim": null,
-     "nivel_min": -0.19,
-     "baixamar_real": {
-      "hora": 9,
-      "nivel": -0.19
-     },
-     "no_pico": false,
-     "nivel_pico": 0.01,
-     "atencao": false
-    },
-    {
-     "data": "2026-12-11",
-     "dow": "Sex",
-     "hora_baixamar": 10,
-     "inicio": null,
-     "fim": null,
-     "nivel_min": -0.21,
-     "baixamar_real": {
-      "hora": 10,
-      "nivel": -0.21
-     },
-     "no_pico": true,
-     "nivel_pico": -0.13,
-     "atencao": false
-    }
-   ]
-  },
-  {
-   "cidade": "Rio de Janeiro",
-   "praias": [
-    "PEDRA DO PONTAL"
-   ],
-   "limiar_p33": -0.21,
-   "janelas": [
-    {
-     "data": "2026-12-05",
-     "dow": "Sáb",
-     "hora_baixamar": 18,
-     "inicio": null,
-     "fim": null,
-     "nivel_min": -0.29,
-     "baixamar_real": {
-      "hora": 18,
-      "nivel": -0.29
-     },
-     "no_pico": false,
-     "nivel_pico": -0.11,
-     "atencao": false
-    },
-    {
-     "data": "2026-12-06",
-     "dow": "Dom",
-     "hora_baixamar": 19,
-     "inicio": null,
-     "fim": null,
-     "nivel_min": -0.44,
-     "baixamar_real": {
-      "hora": 19,
-      "nivel": -0.48
-     },
-     "no_pico": false,
-     "nivel_pico": -0.14,
-     "atencao": false
-    },
-    {
-     "data": "2026-12-07",
-     "dow": "Seg",
-     "hora_baixamar": 19,
-     "inicio": null,
-     "fim": null,
-     "nivel_min": -0.35,
-     "baixamar_real": {
-      "hora": 19,
-      "nivel": -0.45
-     },
-     "no_pico": false,
-     "nivel_pico": -0.04,
-     "atencao": false
-    },
-    {
-     "data": "2026-12-08",
-     "dow": "Ter",
-     "hora_baixamar": 8,
-     "inicio": null,
-     "fim": null,
-     "nivel_min": -0.31,
-     "baixamar_real": {
-      "hora": 8,
-      "nivel": -0.28
-     },
-     "no_pico": false,
-     "nivel_pico": 0.05,
-     "atencao": false
-    },
-    {
-     "data": "2026-12-09",
-     "dow": "Qua",
-     "hora_baixamar": 9,
-     "inicio": null,
-     "fim": null,
-     "nivel_min": -0.21,
-     "baixamar_real": {
-      "hora": 9,
-      "nivel": -0.21
-     },
-     "no_pico": false,
      "nivel_pico": 0.09,
      "atencao": false
     },
@@ -204,13 +189,13 @@
      "hora_baixamar": 9,
      "inicio": null,
      "fim": null,
-     "nivel_min": -0.19,
+     "nivel_min": -0.22,
      "baixamar_real": {
       "hora": 9,
-      "nivel": -0.19
+      "nivel": -0.22
      },
      "no_pico": false,
-     "nivel_pico": 0.01,
+     "nivel_pico": -0.02,
      "atencao": false
     },
     {
@@ -219,13 +204,28 @@
      "hora_baixamar": 10,
      "inicio": null,
      "fim": null,
-     "nivel_min": -0.23,
+     "nivel_min": -0.21,
      "baixamar_real": {
       "hora": 10,
-      "nivel": -0.23
+      "nivel": -0.21
      },
      "no_pico": true,
-     "nivel_pico": -0.14,
+     "nivel_pico": -0.12,
+     "atencao": false
+    },
+    {
+     "data": "2026-12-12",
+     "dow": "Sáb",
+     "hora_baixamar": 10,
+     "inicio": null,
+     "fim": null,
+     "nivel_min": -0.15,
+     "baixamar_real": {
+      "hora": 10,
+      "nivel": -0.15
+     },
+     "no_pico": true,
+     "nivel_pico": -0.12,
      "atencao": false
     }
    ]

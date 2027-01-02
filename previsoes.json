@@ -1,90 +1,81 @@
 {
- "gerado_em": "2027-01-01T10:36:13",
+ "gerado_em": "2027-01-02T09:43:25",
  "modo": "previsão Open-Meteo",
  "horizonte_dias": 7,
  "global": [
   {
-   "data": "2027-01-01",
-   "previsto": 94.0,
-   "nivel": "AMARELO",
-   "feriado": 1,
-   "fim_semana": 0,
-   "prob_dia_alto": 0.146,
-   "soma_obm": 102.6
-  },
-  {
    "data": "2027-01-02",
-   "previsto": 150.0,
-   "nivel": "AMARELO",
+   "previsto": 159.0,
+   "nivel": "LARANJA",
    "feriado": 0,
    "fim_semana": 1,
-   "prob_dia_alto": 0.23,
-   "soma_obm": 122.9
+   "prob_dia_alto": 0.418,
+   "soma_obm": 86.1
   },
   {
    "data": "2027-01-03",
-   "previsto": 282.0,
+   "previsto": 316.0,
    "nivel": "VERMELHO",
    "feriado": 0,
    "fim_semana": 1,
-   "prob_dia_alto": 0.923,
-   "soma_obm": 237.0
+   "prob_dia_alto": 0.917,
+   "soma_obm": 306.8
   },
   {
    "data": "2027-01-04",
-   "previsto": 119.0,
+   "previsto": 152.0,
    "nivel": "VERMELHO",
    "feriado": 0,
    "fim_semana": 0,
-   "prob_dia_alto": 0.768,
-   "soma_obm": 43.4
+   "prob_dia_alto": 0.732,
+   "soma_obm": 54.8
   },
   {
    "data": "2027-01-05",
-   "previsto": 112.0,
+   "previsto": 101.0,
    "nivel": "LARANJA",
    "feriado": 0,
    "fim_semana": 0,
-   "prob_dia_alto": 0.449,
-   "soma_obm": 33.4
+   "prob_dia_alto": 0.663,
+   "soma_obm": 49.5
   },
   {
    "data": "2027-01-06",
-   "previsto": 38.0,
+   "previsto": 59.0,
    "nivel": "VERDE",
    "feriado": 0,
    "fim_semana": 0,
-   "prob_dia_alto": 0.027,
-   "soma_obm": 17.0
+   "prob_dia_alto": 0.07,
+   "soma_obm": 30.7
   },
   {
    "data": "2027-01-07",
-   "previsto": 64.0,
-   "nivel": "LARANJA",
+   "previsto": 50.0,
+   "nivel": "VERDE",
    "feriado": 0,
    "fim_semana": 0,
-   "prob_dia_alto": 0.425,
-   "soma_obm": 28.1
+   "prob_dia_alto": 0.06,
+   "soma_obm": 31.8
+  },
+  {
+   "data": "2027-01-08",
+   "previsto": 64.0,
+   "nivel": "VERDE",
+   "feriado": 0,
+   "fim_semana": 0,
+   "prob_dia_alto": 0.049,
+   "soma_obm": 35.6
   }
  ],
  "por_obm": [
-  {
-   "data": "2027-01-01",
-   "obm": "1º GMAR",
-   "cidade": "Rio de Janeiro",
-   "previsto": 0.2,
-   "nivel": "VERDE",
-   "temp_max": 32.3,
-   "onda_max": 0.48
-  },
   {
    "data": "2027-01-02",
    "obm": "1º GMAR",
    "cidade": "Rio de Janeiro",
    "previsto": 0.3,
    "nivel": "VERDE",
-   "temp_max": 31.3,
-   "onda_max": 0.66
+   "temp_max": 30.5,
+   "onda_max": 0.68
   },
   {
    "data": "2027-01-03",
@@ -92,8 +83,8 @@
    "cidade": "Rio de Janeiro",
    "previsto": 0.5,
    "nivel": "VERDE",
-   "temp_max": 30.4,
-   "onda_max": 0.8
+   "temp_max": 31.0,
+   "onda_max": 0.84
   },
   {
    "data": "2027-01-04",
@@ -101,8 +92,8 @@
    "cidade": "Rio de Janeiro",
    "previsto": 0.1,
    "nivel": "VERDE",
-   "temp_max": 30.6,
-   "onda_max": 0.96
+   "temp_max": 30.3,
+   "onda_max": 0.98
   },
   {
    "data": "2027-01-05",
@@ -110,449 +101,449 @@
    "cidade": "Rio de Janeiro",
    "previsto": 0.1,
    "nivel": "VERDE",
-   "temp_max": 31.3,
+   "temp_max": 31.4,
    "onda_max": 0.84
   },
   {
    "data": "2027-01-06",
    "obm": "1º GMAR",
    "cidade": "Rio de Janeiro",
-   "previsto": 0.1,
+   "previsto": 0.2,
    "nivel": "VERDE",
-   "temp_max": 30.2,
+   "temp_max": 32.7,
    "onda_max": 0.66
   },
   {
    "data": "2027-01-07",
    "obm": "1º GMAR",
    "cidade": "Rio de Janeiro",
-   "previsto": 0.1,
+   "previsto": 0.0,
    "nivel": "VERDE",
-   "temp_max": 28.9,
-   "onda_max": 0.86
+   "temp_max": 29.4,
+   "onda_max": 0.76
   },
   {
-   "data": "2027-01-01",
-   "obm": "18º GBM",
-   "cidade": "Cabo Frio",
-   "previsto": 10.9,
-   "nivel": "AMARELO",
-   "temp_max": 32.3,
-   "onda_max": 1.06
+   "data": "2027-01-08",
+   "obm": "1º GMAR",
+   "cidade": "Rio de Janeiro",
+   "previsto": 0.0,
+   "nivel": "VERDE",
+   "temp_max": 29.5,
+   "onda_max": 0.78
   },
   {
    "data": "2027-01-02",
    "obm": "18º GBM",
    "cidade": "Cabo Frio",
-   "previsto": 5.3,
+   "previsto": 6.1,
    "nivel": "AMARELO",
-   "temp_max": 30.5,
-   "onda_max": 0.98
+   "temp_max": 30.9,
+   "onda_max": 0.96
   },
   {
    "data": "2027-01-03",
    "obm": "18º GBM",
    "cidade": "Cabo Frio",
-   "previsto": 8.0,
+   "previsto": 8.3,
    "nivel": "AMARELO",
-   "temp_max": 30.1,
-   "onda_max": 1.18
+   "temp_max": 30.7,
+   "onda_max": 1.26
   },
   {
    "data": "2027-01-04",
-   "obm": "18º GBM",
-   "cidade": "Cabo Frio",
-   "previsto": 4.5,
-   "nivel": "AMARELO",
-   "temp_max": 31.1,
-   "onda_max": 1.4
-  },
-  {
-   "data": "2027-01-05",
    "obm": "18º GBM",
    "cidade": "Cabo Frio",
    "previsto": 3.9,
    "nivel": "VERDE",
    "temp_max": 31.2,
-   "onda_max": 1.28
+   "onda_max": 1.42
+  },
+  {
+   "data": "2027-01-05",
+   "obm": "18º GBM",
+   "cidade": "Cabo Frio",
+   "previsto": 5.3,
+   "nivel": "AMARELO",
+   "temp_max": 31.5,
+   "onda_max": 1.3
   },
   {
    "data": "2027-01-06",
    "obm": "18º GBM",
    "cidade": "Cabo Frio",
-   "previsto": 3.1,
+   "previsto": 3.5,
    "nivel": "VERDE",
-   "temp_max": 32.1,
-   "onda_max": 1.06
+   "temp_max": 33.0,
+   "onda_max": 1.12
   },
   {
    "data": "2027-01-07",
    "obm": "18º GBM",
    "cidade": "Cabo Frio",
-   "previsto": 4.6,
+   "previsto": 5.1,
    "nivel": "AMARELO",
-   "temp_max": 29.7,
-   "onda_max": 1.2
+   "temp_max": 30.7,
+   "onda_max": 1.1
   },
   {
-   "data": "2027-01-01",
-   "obm": "26º GBM",
-   "cidade": "Paraty",
-   "previsto": 2.9,
+   "data": "2027-01-08",
+   "obm": "18º GBM",
+   "cidade": "Cabo Frio",
+   "previsto": 4.7,
    "nivel": "AMARELO",
-   "temp_max": 32.3,
-   "onda_max": 0.94
+   "temp_max": 30.6,
+   "onda_max": 1.2
   },
   {
    "data": "2027-01-02",
    "obm": "26º GBM",
    "cidade": "Paraty",
-   "previsto": 1.9,
+   "previsto": 2.1,
    "nivel": "AMARELO",
-   "temp_max": 31.3,
-   "onda_max": 0.96
-  },
-  {
-   "data": "2027-01-03",
-   "obm": "26º GBM",
-   "cidade": "Paraty",
-   "previsto": 2.5,
-   "nivel": "AMARELO",
-   "temp_max": 30.7,
-   "onda_max": 1.24
-  },
-  {
-   "data": "2027-01-04",
-   "obm": "26º GBM",
-   "cidade": "Paraty",
-   "previsto": 1.0,
-   "nivel": "AMARELO",
-   "temp_max": 30.6,
-   "onda_max": 1.38
-  },
-  {
-   "data": "2027-01-05",
-   "obm": "26º GBM",
-   "cidade": "Paraty",
-   "previsto": 1.0,
-   "nivel": "AMARELO",
-   "temp_max": 31.6,
-   "onda_max": 1.28
-  },
-  {
-   "data": "2027-01-06",
-   "obm": "26º GBM",
-   "cidade": "Paraty",
-   "previsto": 0.6,
-   "nivel": "VERDE",
-   "temp_max": 28.2,
-   "onda_max": 0.96
-  },
-  {
-   "data": "2027-01-07",
-   "obm": "26º GBM",
-   "cidade": "Paraty",
-   "previsto": 1.0,
-   "nivel": "AMARELO",
-   "temp_max": 28.6,
-   "onda_max": 1.2
-  },
-  {
-   "data": "2027-01-01",
-   "obm": "2º GMAR",
-   "cidade": "Rio de Janeiro",
-   "previsto": 26.2,
-   "nivel": "LARANJA",
-   "temp_max": 32.0,
+   "temp_max": 30.4,
    "onda_max": 1.0
   },
   {
+   "data": "2027-01-03",
+   "obm": "26º GBM",
+   "cidade": "Paraty",
+   "previsto": 4.0,
+   "nivel": "LARANJA",
+   "temp_max": 30.3,
+   "onda_max": 1.36
+  },
+  {
+   "data": "2027-01-04",
+   "obm": "26º GBM",
+   "cidade": "Paraty",
+   "previsto": 1.5,
+   "nivel": "AMARELO",
+   "temp_max": 30.6,
+   "onda_max": 1.44
+  },
+  {
+   "data": "2027-01-05",
+   "obm": "26º GBM",
+   "cidade": "Paraty",
+   "previsto": 1.2,
+   "nivel": "AMARELO",
+   "temp_max": 30.1,
+   "onda_max": 1.4
+  },
+  {
+   "data": "2027-01-06",
+   "obm": "26º GBM",
+   "cidade": "Paraty",
+   "previsto": 0.7,
+   "nivel": "VERDE",
+   "temp_max": 28.5,
+   "onda_max": 1.1
+  },
+  {
+   "data": "2027-01-07",
+   "obm": "26º GBM",
+   "cidade": "Paraty",
+   "previsto": 1.1,
+   "nivel": "AMARELO",
+   "temp_max": 29.5,
+   "onda_max": 1.06
+  },
+  {
+   "data": "2027-01-08",
+   "obm": "26º GBM",
+   "cidade": "Paraty",
+   "previsto": 1.1,
+   "nivel": "AMARELO",
+   "temp_max": 29.1,
+   "onda_max": 1.02
+  },
+  {
    "data": "2027-01-02",
    "obm": "2º GMAR",
    "cidade": "Rio de Janeiro",
-   "previsto": 31.5,
-   "nivel": "LARANJA",
-   "temp_max": 31.2,
-   "onda_max": 1.36
+   "previsto": 14.9,
+   "nivel": "AMARELO",
+   "temp_max": 30.4,
+   "onda_max": 1.34
   },
   {
    "data": "2027-01-03",
    "obm": "2º GMAR",
    "cidade": "Rio de Janeiro",
-   "previsto": 21.6,
-   "nivel": "AMARELO",
-   "temp_max": 30.5,
-   "onda_max": 1.68
+   "previsto": 30.3,
+   "nivel": "LARANJA",
+   "temp_max": 30.9,
+   "onda_max": 1.72
   },
   {
    "data": "2027-01-04",
    "obm": "2º GMAR",
    "cidade": "Rio de Janeiro",
-   "previsto": 5.1,
+   "previsto": 5.0,
    "nivel": "AMARELO",
-   "temp_max": 30.9,
-   "onda_max": 1.76
+   "temp_max": 30.7,
+   "onda_max": 1.84
   },
   {
    "data": "2027-01-05",
    "obm": "2º GMAR",
    "cidade": "Rio de Janeiro",
-   "previsto": 4.3,
+   "previsto": 8.8,
    "nivel": "AMARELO",
-   "temp_max": 31.3,
-   "onda_max": 1.6
+   "temp_max": 31.9,
+   "onda_max": 1.64
   },
   {
    "data": "2027-01-06",
    "obm": "2º GMAR",
    "cidade": "Rio de Janeiro",
-   "previsto": 3.2,
+   "previsto": 8.7,
    "nivel": "AMARELO",
-   "temp_max": 31.4,
-   "onda_max": 1.18
+   "temp_max": 32.9,
+   "onda_max": 1.2
   },
   {
    "data": "2027-01-07",
    "obm": "2º GMAR",
    "cidade": "Rio de Janeiro",
-   "previsto": 4.6,
+   "previsto": 7.4,
    "nivel": "AMARELO",
    "temp_max": 29.3,
-   "onda_max": 1.54
+   "onda_max": 1.36
   },
   {
-   "data": "2027-01-01",
-   "obm": "3º GMAR",
+   "data": "2027-01-08",
+   "obm": "2º GMAR",
    "cidade": "Rio de Janeiro",
-   "previsto": 6.7,
+   "previsto": 7.3,
    "nivel": "AMARELO",
-   "temp_max": 32.2,
-   "onda_max": 0.86
+   "temp_max": 29.6,
+   "onda_max": 1.32
   },
   {
    "data": "2027-01-02",
    "obm": "3º GMAR",
    "cidade": "Rio de Janeiro",
-   "previsto": 38.8,
+   "previsto": 30.3,
    "nivel": "LARANJA",
-   "temp_max": 31.3,
+   "temp_max": 30.5,
    "onda_max": 1.14
   },
   {
    "data": "2027-01-03",
    "obm": "3º GMAR",
    "cidade": "Rio de Janeiro",
-   "previsto": 150.1,
+   "previsto": 182.9,
    "nivel": "VERMELHO",
-   "temp_max": 30.4,
-   "onda_max": 1.4
+   "temp_max": 31.0,
+   "onda_max": 1.46
   },
   {
    "data": "2027-01-04",
    "obm": "3º GMAR",
    "cidade": "Rio de Janeiro",
-   "previsto": 14.8,
+   "previsto": 20.6,
    "nivel": "AMARELO",
-   "temp_max": 30.6,
-   "onda_max": 1.58
+   "temp_max": 30.3,
+   "onda_max": 1.6
   },
   {
    "data": "2027-01-05",
    "obm": "3º GMAR",
    "cidade": "Rio de Janeiro",
-   "previsto": 13.7,
+   "previsto": 16.4,
    "nivel": "AMARELO",
    "temp_max": 31.3,
-   "onda_max": 1.38
+   "onda_max": 1.4
   },
   {
    "data": "2027-01-06",
    "obm": "3º GMAR",
    "cidade": "Rio de Janeiro",
-   "previsto": 1.8,
-   "nivel": "VERDE",
-   "temp_max": 30.2,
-   "onda_max": 1.02
+   "previsto": 5.5,
+   "nivel": "AMARELO",
+   "temp_max": 32.6,
+   "onda_max": 1.08
   },
   {
    "data": "2027-01-07",
    "obm": "3º GMAR",
    "cidade": "Rio de Janeiro",
-   "previsto": 6.6,
+   "previsto": 6.3,
    "nivel": "AMARELO",
-   "temp_max": 28.9,
-   "onda_max": 1.34
+   "temp_max": 29.4,
+   "onda_max": 1.16
   },
   {
-   "data": "2027-01-01",
-   "obm": "4º GMAR",
-   "cidade": "Niterói",
-   "previsto": 8.8,
+   "data": "2027-01-08",
+   "obm": "3º GMAR",
+   "cidade": "Rio de Janeiro",
+   "previsto": 7.2,
    "nivel": "AMARELO",
-   "temp_max": 33.0,
-   "onda_max": 1.12
+   "temp_max": 29.5,
+   "onda_max": 1.16
   },
   {
    "data": "2027-01-02",
    "obm": "4º GMAR",
    "cidade": "Niterói",
-   "previsto": 7.6,
+   "previsto": 6.2,
    "nivel": "AMARELO",
-   "temp_max": 31.9,
+   "temp_max": 31.1,
    "onda_max": 1.4
   },
   {
    "data": "2027-01-03",
    "obm": "4º GMAR",
    "cidade": "Niterói",
-   "previsto": 8.4,
-   "nivel": "AMARELO",
-   "temp_max": 31.0,
-   "onda_max": 1.7
+   "previsto": 18.6,
+   "nivel": "LARANJA",
+   "temp_max": 32.0,
+   "onda_max": 1.74
   },
   {
    "data": "2027-01-04",
    "obm": "4º GMAR",
    "cidade": "Niterói",
-   "previsto": 2.1,
+   "previsto": 4.3,
    "nivel": "AMARELO",
-   "temp_max": 31.4,
+   "temp_max": 31.2,
    "onda_max": 1.94
   },
   {
    "data": "2027-01-05",
    "obm": "4º GMAR",
    "cidade": "Niterói",
-   "previsto": 1.8,
+   "previsto": 3.0,
    "nivel": "AMARELO",
-   "temp_max": 31.6,
-   "onda_max": 1.66
+   "temp_max": 32.1,
+   "onda_max": 1.68
   },
   {
    "data": "2027-01-06",
    "obm": "4º GMAR",
    "cidade": "Niterói",
-   "previsto": 0.6,
-   "nivel": "VERDE",
-   "temp_max": 30.6,
-   "onda_max": 1.26
+   "previsto": 1.6,
+   "nivel": "AMARELO",
+   "temp_max": 33.2,
+   "onda_max": 1.28
   },
   {
    "data": "2027-01-07",
    "obm": "4º GMAR",
    "cidade": "Niterói",
-   "previsto": 1.9,
+   "previsto": 2.3,
    "nivel": "AMARELO",
-   "temp_max": 29.5,
-   "onda_max": 1.58
+   "temp_max": 30.0,
+   "onda_max": 1.4
   },
   {
-   "data": "2027-01-01",
-   "obm": "5º GBM",
-   "cidade": "Campos dos Goytacazes",
-   "previsto": 2.5,
-   "nivel": "LARANJA",
-   "temp_max": 35.4,
-   "onda_max": null
+   "data": "2027-01-08",
+   "obm": "4º GMAR",
+   "cidade": "Niterói",
+   "previsto": 2.1,
+   "nivel": "AMARELO",
+   "temp_max": 30.0,
+   "onda_max": 1.42
   },
   {
    "data": "2027-01-02",
    "obm": "5º GBM",
    "cidade": "Campos dos Goytacazes",
-   "previsto": 2.0,
-   "nivel": "LARANJA",
-   "temp_max": 33.2,
+   "previsto": 1.5,
+   "nivel": "AMARELO",
+   "temp_max": 33.3,
    "onda_max": null
   },
   {
    "data": "2027-01-03",
    "obm": "5º GBM",
    "cidade": "Campos dos Goytacazes",
-   "previsto": 1.8,
+   "previsto": 1.3,
    "nivel": "AMARELO",
-   "temp_max": 32.8,
-   "onda_max": null
-  },
-  {
-   "data": "2027-01-04",
-   "obm": "5º GBM",
-   "cidade": "Campos dos Goytacazes",
-   "previsto": 1.5,
-   "nivel": "AMARELO",
-   "temp_max": 33.7,
-   "onda_max": null
-  },
-  {
-   "data": "2027-01-05",
-   "obm": "5º GBM",
-   "cidade": "Campos dos Goytacazes",
-   "previsto": 0.5,
-   "nivel": "VERDE",
-   "temp_max": 34.0,
-   "onda_max": null
-  },
-  {
-   "data": "2027-01-06",
-   "obm": "5º GBM",
-   "cidade": "Campos dos Goytacazes",
-   "previsto": 0.9,
-   "nivel": "VERDE",
    "temp_max": 31.5,
    "onda_max": null
   },
   {
+   "data": "2027-01-04",
+   "obm": "5º GBM",
+   "cidade": "Campos dos Goytacazes",
+   "previsto": 0.6,
+   "nivel": "VERDE",
+   "temp_max": 32.8,
+   "onda_max": null
+  },
+  {
+   "data": "2027-01-05",
+   "obm": "5º GBM",
+   "cidade": "Campos dos Goytacazes",
+   "previsto": 0.9,
+   "nivel": "VERDE",
+   "temp_max": 34.2,
+   "onda_max": null
+  },
+  {
+   "data": "2027-01-06",
+   "obm": "5º GBM",
+   "cidade": "Campos dos Goytacazes",
+   "previsto": 0.5,
+   "nivel": "VERDE",
+   "temp_max": 32.4,
+   "onda_max": null
+  },
+  {
    "data": "2027-01-07",
    "obm": "5º GBM",
    "cidade": "Campos dos Goytacazes",
    "previsto": 0.4,
    "nivel": "VERDE",
-   "temp_max": 30.6,
+   "temp_max": 32.6,
    "onda_max": null
   },
   {
-   "data": "2027-01-01",
-   "obm": "9º GBM",
-   "cidade": "Macaé",
-   "previsto": 4.6,
-   "nivel": "LARANJA",
+   "data": "2027-01-08",
+   "obm": "5º GBM",
+   "cidade": "Campos dos Goytacazes",
+   "previsto": 0.6,
+   "nivel": "VERDE",
    "temp_max": 31.9,
-   "onda_max": 1.08
+   "onda_max": null
   },
   {
    "data": "2027-01-02",
    "obm": "9º GBM",
    "cidade": "Macaé",
-   "previsto": 2.3,
+   "previsto": 2.0,
    "nivel": "AMARELO",
-   "temp_max": 29.7,
-   "onda_max": 0.84
+   "temp_max": 30.1,
+   "onda_max": 0.82
   },
   {
    "data": "2027-01-03",
    "obm": "9º GBM",
    "cidade": "Macaé",
-   "previsto": 2.3,
+   "previsto": 3.5,
    "nivel": "AMARELO",
-   "temp_max": 29.1,
-   "onda_max": 1.06
+   "temp_max": 29.7,
+   "onda_max": 1.08
   },
   {
    "data": "2027-01-04",
    "obm": "9º GBM",
    "cidade": "Macaé",
-   "previsto": 1.5,
-   "nivel": "AMARELO",
-   "temp_max": 29.7,
-   "onda_max": 1.26
+   "previsto": 0.9,
+   "nivel": "VERDE",
+   "temp_max": 30.4,
+   "onda_max": 1.28
   },
   {
    "data": "2027-01-05",
    "obm": "9º GBM",
    "cidade": "Macaé",
-   "previsto": 0.6,
+   "previsto": 0.8,
    "nivel": "VERDE",
-   "temp_max": 30.9,
-   "onda_max": 1.1
+   "temp_max": 30.7,
+   "onda_max": 1.14
   },
   {
    "data": "2027-01-06",
@@ -560,26 +551,26 @@
    "cidade": "Macaé",
    "previsto": 0.4,
    "nivel": "VERDE",
-   "temp_max": 29.2,
-   "onda_max": 0.88
+   "temp_max": 32.7,
+   "onda_max": 0.94
   },
   {
    "data": "2027-01-07",
    "obm": "9º GBM",
    "cidade": "Macaé",
-   "previsto": 0.4,
+   "previsto": 0.5,
    "nivel": "VERDE",
-   "temp_max": 29.3,
-   "onda_max": 0.9
+   "temp_max": 29.2,
+   "onda_max": 0.84
   },
   {
-   "data": "2027-01-01",
-   "obm": "DBM 1/26",
-   "cidade": "Paraty",
+   "data": "2027-01-08",
+   "obm": "9º GBM",
+   "cidade": "Macaé",
    "previsto": 0.7,
    "nivel": "VERDE",
-   "temp_max": 30.6,
-   "onda_max": 0.44
+   "temp_max": 30.3,
+   "onda_max": 1.0
   },
   {
    "data": "2027-01-02",
@@ -587,7 +578,7 @@
    "cidade": "Paraty",
    "previsto": 0.6,
    "nivel": "VERDE",
-   "temp_max": 30.2,
+   "temp_max": 29.4,
    "onda_max": 0.5
   },
   {
@@ -596,80 +587,80 @@
    "cidade": "Paraty",
    "previsto": 1.1,
    "nivel": "AMARELO",
-   "temp_max": 29.3,
-   "onda_max": 0.58
+   "temp_max": 28.9,
+   "onda_max": 0.68
   },
   {
    "data": "2027-01-04",
    "obm": "DBM 1/26",
    "cidade": "Paraty",
-   "previsto": 0.2,
+   "previsto": 0.0,
    "nivel": "VERDE",
-   "temp_max": 30.4,
-   "onda_max": 0.62
+   "temp_max": 28.7,
+   "onda_max": 0.7
   },
   {
    "data": "2027-01-05",
    "obm": "DBM 1/26",
    "cidade": "Paraty",
-   "previsto": 0.1,
+   "previsto": 0.2,
    "nivel": "VERDE",
-   "temp_max": 30.4,
-   "onda_max": 0.56
+   "temp_max": 29.7,
+   "onda_max": 0.72
   },
   {
    "data": "2027-01-06",
    "obm": "DBM 1/26",
    "cidade": "Paraty",
-   "previsto": 0.1,
+   "previsto": 0.2,
    "nivel": "VERDE",
-   "temp_max": 27.1,
-   "onda_max": 0.46
+   "temp_max": 28.6,
+   "onda_max": 0.58
   },
   {
    "data": "2027-01-07",
    "obm": "DBM 1/26",
    "cidade": "Paraty",
-   "previsto": 0.1,
+   "previsto": 0.4,
    "nivel": "VERDE",
-   "temp_max": 26.6,
-   "onda_max": 0.44
+   "temp_max": 28.0,
+   "onda_max": 0.42
   },
   {
-   "data": "2027-01-01",
-   "obm": "DBM 1/27",
-   "cidade": "Saquarema",
-   "previsto": 1.5,
-   "nivel": "AMARELO",
-   "temp_max": 31.9,
-   "onda_max": 0.76
+   "data": "2027-01-08",
+   "obm": "DBM 1/26",
+   "cidade": "Paraty",
+   "previsto": 0.5,
+   "nivel": "VERDE",
+   "temp_max": 28.4,
+   "onda_max": 0.52
   },
   {
    "data": "2027-01-02",
    "obm": "DBM 1/27",
    "cidade": "Saquarema",
-   "previsto": 1.2,
+   "previsto": 1.4,
    "nivel": "AMARELO",
-   "temp_max": 31.2,
-   "onda_max": 1.02
+   "temp_max": 31.0,
+   "onda_max": 1.08
   },
   {
    "data": "2027-01-03",
    "obm": "DBM 1/27",
    "cidade": "Saquarema",
-   "previsto": 2.0,
-   "nivel": "LARANJA",
+   "previsto": 1.9,
+   "nivel": "AMARELO",
    "temp_max": 31.5,
-   "onda_max": 1.34
+   "onda_max": 1.36
   },
   {
    "data": "2027-01-04",
    "obm": "DBM 1/27",
    "cidade": "Saquarema",
-   "previsto": 0.8,
+   "previsto": 0.5,
    "nivel": "VERDE",
-   "temp_max": 31.6,
-   "onda_max": 1.7
+   "temp_max": 30.8,
+   "onda_max": 1.66
   },
   {
    "data": "2027-01-05",
@@ -678,7 +669,7 @@
    "previsto": 0.5,
    "nivel": "VERDE",
    "temp_max": 32.5,
-   "onda_max": 1.46
+   "onda_max": 1.4
   },
   {
    "data": "2027-01-06",
@@ -686,8 +677,8 @@
    "cidade": "Saquarema",
    "previsto": 0.3,
    "nivel": "VERDE",
-   "temp_max": 32.1,
-   "onda_max": 1.08
+   "temp_max": 32.9,
+   "onda_max": 1.06
   },
   {
    "data": "2027-01-07",
@@ -695,17 +686,17 @@
    "cidade": "Saquarema",
    "previsto": 0.5,
    "nivel": "VERDE",
-   "temp_max": 29.2,
-   "onda_max": 1.5
+   "temp_max": 29.5,
+   "onda_max": 1.32
   },
   {
-   "data": "2027-01-01",
-   "obm": "DBM 1/M",
-   "cidade": "Rio de Janeiro",
-   "previsto": 0.0,
+   "data": "2027-01-08",
+   "obm": "DBM 1/27",
+   "cidade": "Saquarema",
+   "previsto": 0.8,
    "nivel": "VERDE",
-   "temp_max": 33.4,
-   "onda_max": 0.12
+   "temp_max": 28.7,
+   "onda_max": 1.36
   },
   {
    "data": "2027-01-02",
@@ -713,8 +704,8 @@
    "cidade": "Rio de Janeiro",
    "previsto": 0.0,
    "nivel": "VERDE",
-   "temp_max": 32.9,
-   "onda_max": 0.2
+   "temp_max": 31.9,
+   "onda_max": 0.18
   },
   {
    "data": "2027-01-03",
@@ -722,8 +713,8 @@
    "cidade": "Rio de Janeiro",
    "previsto": 0.0,
    "nivel": "VERDE",
-   "temp_max": 32.0,
-   "onda_max": 0.2
+   "temp_max": 31.6,
+   "onda_max": 0.22
   },
   {
    "data": "2027-01-04",
@@ -731,8 +722,8 @@
    "cidade": "Rio de Janeiro",
    "previsto": 0.0,
    "nivel": "VERDE",
-   "temp_max": 33.2,
-   "onda_max": 0.2
+   "temp_max": 32.8,
+   "onda_max": 0.26
   },
   {
    "data": "2027-01-05",
@@ -740,8 +731,8 @@
    "cidade": "Rio de Janeiro",
    "previsto": 0.0,
    "nivel": "VERDE",
-   "temp_max": 30.1,
-   "onda_max": 0.18
+   "temp_max": 30.6,
+   "onda_max": 0.2
   },
   {
    "data": "2027-01-06",
@@ -749,8 +740,8 @@
    "cidade": "Rio de Janeiro",
    "previsto": 0.0,
    "nivel": "VERDE",
-   "temp_max": 31.4,
-   "onda_max": 0.14
+   "temp_max": 31.2,
+   "onda_max": 0.18
   },
   {
    "data": "2027-01-07",
@@ -758,17 +749,17 @@
    "cidade": "Rio de Janeiro",
    "previsto": 0.0,
    "nivel": "VERDE",
-   "temp_max": 29.6,
+   "temp_max": 30.9,
    "onda_max": 0.2
   },
   {
-   "data": "2027-01-01",
-   "obm": "DBM 2/10",
-   "cidade": "Ilha Grande",
-   "previsto": 3.4,
-   "nivel": "LARANJA",
-   "temp_max": 32.3,
-   "onda_max": 0.8
+   "data": "2027-01-08",
+   "obm": "DBM 1/M",
+   "cidade": "Rio de Janeiro",
+   "previsto": 0.0,
+   "nivel": "VERDE",
+   "temp_max": 30.6,
+   "onda_max": 0.22
   },
   {
    "data": "2027-01-02",
@@ -776,71 +767,71 @@
    "cidade": "Ilha Grande",
    "previsto": 1.2,
    "nivel": "AMARELO",
-   "temp_max": 30.7,
+   "temp_max": 30.2,
    "onda_max": 0.94
   },
   {
    "data": "2027-01-03",
    "obm": "DBM 2/10",
    "cidade": "Ilha Grande",
-   "previsto": 1.6,
+   "previsto": 2.5,
    "nivel": "AMARELO",
-   "temp_max": 29.9,
-   "onda_max": 1.14
+   "temp_max": 30.4,
+   "onda_max": 1.24
   },
   {
    "data": "2027-01-04",
    "obm": "DBM 2/10",
    "cidade": "Ilha Grande",
-   "previsto": 1.6,
+   "previsto": 1.7,
    "nivel": "AMARELO",
-   "temp_max": 31.2,
-   "onda_max": 1.18
+   "temp_max": 31.0,
+   "onda_max": 1.28
   },
   {
    "data": "2027-01-05",
    "obm": "DBM 2/10",
    "cidade": "Ilha Grande",
-   "previsto": 1.0,
-   "nivel": "AMARELO",
-   "temp_max": 31.1,
-   "onda_max": 1.12
+   "previsto": 3.4,
+   "nivel": "LARANJA",
+   "temp_max": 31.6,
+   "onda_max": 1.26
   },
   {
    "data": "2027-01-06",
    "obm": "DBM 2/10",
    "cidade": "Ilha Grande",
-   "previsto": 0.6,
+   "previsto": 0.7,
    "nivel": "VERDE",
-   "temp_max": 29.4,
-   "onda_max": 0.82
+   "temp_max": 30.3,
+   "onda_max": 0.9
   },
   {
    "data": "2027-01-07",
    "obm": "DBM 2/10",
    "cidade": "Ilha Grande",
-   "previsto": 1.4,
+   "previsto": 1.3,
    "nivel": "AMARELO",
-   "temp_max": 28.7,
-   "onda_max": 1.06
+   "temp_max": 29.8,
+   "onda_max": 0.98
   },
   {
-   "data": "2027-01-01",
-   "obm": "DBM 2/9",
-   "cidade": "Rio das Ostras",
-   "previsto": 2.4,
-   "nivel": "LARANJA",
-   "temp_max": 32.7,
-   "onda_max": 1.1
+   "data": "2027-01-08",
+   "obm": "DBM 2/10",
+   "cidade": "Ilha Grande",
+   "previsto": 0.9,
+   "nivel": "VERDE",
+   "temp_max": 30.2,
+   "onda_max": 0.88
   },
   {
    "data": "2027-01-02",
    "obm": "DBM 2/9",
    "cidade": "Rio das Ostras",
-   "previsto": 0.9,
+   "previsto": 0.8,
    "nivel": "VERDE",
    "temp_max": 30.4,
-   "onda_max": 0.8
+   "onda_max": 0.76
   },
   {
    "data": "2027-01-03",
@@ -848,35 +839,35 @@
    "cidade": "Rio das Ostras",
    "previsto": 1.2,
    "nivel": "AMARELO",
-   "temp_max": 29.9,
-   "onda_max": 1.0
+   "temp_max": 30.5,
+   "onda_max": 1.02
   },
   {
    "data": "2027-01-04",
    "obm": "DBM 2/9",
    "cidade": "Rio das Ostras",
-   "previsto": 0.5,
+   "previsto": 0.4,
    "nivel": "VERDE",
-   "temp_max": 30.2,
-   "onda_max": 0.96
+   "temp_max": 31.1,
+   "onda_max": 1.0
   },
   {
    "data": "2027-01-05",
    "obm": "DBM 2/9",
    "cidade": "Rio das Ostras",
-   "previsto": 0.4,
+   "previsto": 0.5,
    "nivel": "VERDE",
-   "temp_max": 31.2,
-   "onda_max": 0.86
+   "temp_max": 31.3,
+   "onda_max": 0.96
   },
   {
    "data": "2027-01-06",
    "obm": "DBM 2/9",
    "cidade": "Rio das Ostras",
-   "previsto": 0.2,
+   "previsto": 0.3,
    "nivel": "VERDE",
-   "temp_max": 29.8,
-   "onda_max": 0.78
+   "temp_max": 31.9,
+   "onda_max": 0.92
   },
   {
    "data": "2027-01-07",
@@ -884,53 +875,53 @@
    "cidade": "Rio das Ostras",
    "previsto": 0.3,
    "nivel": "VERDE",
-   "temp_max": 29.3,
-   "onda_max": 0.56
+   "temp_max": 29.5,
+   "onda_max": 0.68
   },
   {
-   "data": "2027-01-01",
-   "obm": "DBM 2/M",
-   "cidade": "Rio de Janeiro",
-   "previsto": 1.1,
-   "nivel": "AMARELO",
-   "temp_max": 34.5,
-   "onda_max": 0.24
+   "data": "2027-01-08",
+   "obm": "DBM 2/9",
+   "cidade": "Rio das Ostras",
+   "previsto": 0.5,
+   "nivel": "VERDE",
+   "temp_max": 30.6,
+   "onda_max": 0.7
   },
   {
    "data": "2027-01-02",
    "obm": "DBM 2/M",
    "cidade": "Rio de Janeiro",
-   "previsto": 0.8,
+   "previsto": 0.6,
    "nivel": "VERDE",
-   "temp_max": 33.1,
+   "temp_max": 32.5,
    "onda_max": 0.38
   },
   {
    "data": "2027-01-03",
    "obm": "DBM 2/M",
    "cidade": "Rio de Janeiro",
-   "previsto": 0.6,
+   "previsto": 0.4,
    "nivel": "VERDE",
-   "temp_max": 32.9,
-   "onda_max": 0.42
+   "temp_max": 32.1,
+   "onda_max": 0.44
   },
   {
    "data": "2027-01-04",
    "obm": "DBM 2/M",
    "cidade": "Rio de Janeiro",
-   "previsto": 0.2,
+   "previsto": 0.4,
    "nivel": "VERDE",
-   "temp_max": 32.9,
-   "onda_max": 0.48
+   "temp_max": 33.0,
+   "onda_max": 0.52
   },
   {
    "data": "2027-01-05",
    "obm": "DBM 2/M",
    "cidade": "Rio de Janeiro",
-   "previsto": 0.5,
+   "previsto": 0.6,
    "nivel": "VERDE",
-   "temp_max": 33.1,
-   "onda_max": 0.42
+   "temp_max": 34.7,
+   "onda_max": 0.44
   },
   {
    "data": "2027-01-06",
@@ -938,8 +929,8 @@
    "cidade": "Rio de Janeiro",
    "previsto": 0.2,
    "nivel": "VERDE",
-   "temp_max": 31.1,
-   "onda_max": 0.36
+   "temp_max": 32.8,
+   "onda_max": 0.38
   },
   {
    "data": "2027-01-07",
@@ -947,35 +938,35 @@
    "cidade": "Rio de Janeiro",
    "previsto": 0.2,
    "nivel": "VERDE",
-   "temp_max": 29.9,
-   "onda_max": 0.42
+   "temp_max": 30.0,
+   "onda_max": 0.4
   },
   {
-   "data": "2027-01-01",
-   "obm": "DBM 3/5",
-   "cidade": "São João da Barra",
-   "previsto": 6.2,
-   "nivel": "LARANJA",
-   "temp_max": 30.3,
-   "onda_max": 1.32
+   "data": "2027-01-08",
+   "obm": "DBM 2/M",
+   "cidade": "Rio de Janeiro",
+   "previsto": 0.2,
+   "nivel": "VERDE",
+   "temp_max": 30.2,
+   "onda_max": 0.46
   },
   {
    "data": "2027-01-02",
    "obm": "DBM 3/5",
    "cidade": "São João da Barra",
-   "previsto": 2.4,
+   "previsto": 2.9,
    "nivel": "AMARELO",
-   "temp_max": 29.7,
-   "onda_max": 0.98
+   "temp_max": 30.0,
+   "onda_max": 1.0
   },
   {
    "data": "2027-01-03",
    "obm": "DBM 3/5",
    "cidade": "São João da Barra",
-   "previsto": 3.6,
+   "previsto": 3.9,
    "nivel": "LARANJA",
-   "temp_max": 28.7,
-   "onda_max": 1.12
+   "temp_max": 29.5,
+   "onda_max": 1.1
   },
   {
    "data": "2027-01-04",
@@ -983,152 +974,152 @@
    "cidade": "São João da Barra",
    "previsto": 1.0,
    "nivel": "AMARELO",
-   "temp_max": 29.9,
+   "temp_max": 30.3,
    "onda_max": 1.1
   },
   {
    "data": "2027-01-05",
+   "obm": "DBM 3/5",
+   "cidade": "São João da Barra",
+   "previsto": 0.9,
+   "nivel": "VERDE",
+   "temp_max": 31.1,
+   "onda_max": 1.02
+  },
+  {
+   "data": "2027-01-06",
+   "obm": "DBM 3/5",
+   "cidade": "São João da Barra",
+   "previsto": 0.6,
+   "nivel": "VERDE",
+   "temp_max": 31.2,
+   "onda_max": 1.06
+  },
+  {
+   "data": "2027-01-07",
+   "obm": "DBM 3/5",
+   "cidade": "São João da Barra",
+   "previsto": 0.2,
+   "nivel": "VERDE",
+   "temp_max": 32.8,
+   "onda_max": 0.96
+  },
+  {
+   "data": "2027-01-08",
    "obm": "DBM 3/5",
    "cidade": "São João da Barra",
    "previsto": 0.8,
    "nivel": "VERDE",
-   "temp_max": 31.4,
-   "onda_max": 1.12
-  },
-  {
-   "data": "2027-01-06",
-   "obm": "DBM 3/5",
-   "cidade": "São João da Barra",
-   "previsto": 1.0,
-   "nivel": "AMARELO",
-   "temp_max": 31.0,
-   "onda_max": 1.16
-  },
-  {
-   "data": "2027-01-07",
-   "obm": "DBM 3/5",
-   "cidade": "São João da Barra",
-   "previsto": 0.3,
-   "nivel": "VERDE",
-   "temp_max": 31.0,
-   "onda_max": 1.0
-  },
-  {
-   "data": "2027-01-01",
-   "obm": "DBM 3/M",
-   "cidade": "Rio de Janeiro",
-   "previsto": 12.5,
-   "nivel": "LARANJA",
    "temp_max": 30.2,
-   "onda_max": 0.98
+   "onda_max": 0.78
   },
   {
    "data": "2027-01-02",
    "obm": "DBM 3/M",
    "cidade": "Rio de Janeiro",
-   "previsto": 16.7,
-   "nivel": "LARANJA",
+   "previsto": 8.8,
+   "nivel": "AMARELO",
    "temp_max": 29.3,
+   "onda_max": 1.32
+  },
+  {
+   "data": "2027-01-03",
+   "obm": "DBM 3/M",
+   "cidade": "Rio de Janeiro",
+   "previsto": 28.0,
+   "nivel": "LARANJA",
+   "temp_max": 29.1,
+   "onda_max": 1.7
+  },
+  {
+   "data": "2027-01-04",
+   "obm": "DBM 3/M",
+   "cidade": "Rio de Janeiro",
+   "previsto": 8.0,
+   "nivel": "AMARELO",
+   "temp_max": 29.0,
+   "onda_max": 1.8
+  },
+  {
+   "data": "2027-01-05",
+   "obm": "DBM 3/M",
+   "cidade": "Rio de Janeiro",
+   "previsto": 3.8,
+   "nivel": "AMARELO",
+   "temp_max": 29.5,
+   "onda_max": 1.6
+  },
+  {
+   "data": "2027-01-06",
+   "obm": "DBM 3/M",
+   "cidade": "Rio de Janeiro",
+   "previsto": 4.3,
+   "nivel": "AMARELO",
+   "temp_max": 31.9,
+   "onda_max": 1.2
+  },
+  {
+   "data": "2027-01-07",
+   "obm": "DBM 3/M",
+   "cidade": "Rio de Janeiro",
+   "previsto": 3.4,
+   "nivel": "AMARELO",
+   "temp_max": 28.6,
    "onda_max": 1.34
   },
   {
-   "data": "2027-01-03",
+   "data": "2027-01-08",
    "obm": "DBM 3/M",
    "cidade": "Rio de Janeiro",
-   "previsto": 17.0,
-   "nivel": "LARANJA",
-   "temp_max": 28.8,
-   "onda_max": 1.64
-  },
-  {
-   "data": "2027-01-04",
-   "obm": "DBM 3/M",
-   "cidade": "Rio de Janeiro",
-   "previsto": 4.5,
+   "previsto": 4.8,
    "nivel": "AMARELO",
    "temp_max": 29.1,
-   "onda_max": 1.72
-  },
-  {
-   "data": "2027-01-05",
-   "obm": "DBM 3/M",
-   "cidade": "Rio de Janeiro",
-   "previsto": 2.0,
-   "nivel": "AMARELO",
-   "temp_max": 29.4,
-   "onda_max": 1.58
-  },
-  {
-   "data": "2027-01-06",
-   "obm": "DBM 3/M",
-   "cidade": "Rio de Janeiro",
-   "previsto": 1.9,
-   "nivel": "VERDE",
-   "temp_max": 30.5,
-   "onda_max": 1.16
-  },
-  {
-   "data": "2027-01-07",
-   "obm": "DBM 3/M",
-   "cidade": "Rio de Janeiro",
-   "previsto": 3.3,
-   "nivel": "AMARELO",
-   "temp_max": 28.4,
-   "onda_max": 1.52
-  },
-  {
-   "data": "2027-01-01",
-   "obm": "DBM 4/M",
-   "cidade": "Rio de Janeiro",
-   "previsto": 7.9,
-   "nivel": "AMARELO",
-   "temp_max": 30.2,
-   "onda_max": 0.96
+   "onda_max": 1.3
   },
   {
    "data": "2027-01-02",
    "obm": "DBM 4/M",
    "cidade": "Rio de Janeiro",
-   "previsto": 7.1,
+   "previsto": 3.5,
    "nivel": "AMARELO",
-   "temp_max": 29.3,
-   "onda_max": 1.28
+   "temp_max": 29.2,
+   "onda_max": 1.26
   },
   {
    "data": "2027-01-03",
    "obm": "DBM 4/M",
    "cidade": "Rio de Janeiro",
-   "previsto": 11.2,
+   "previsto": 13.7,
    "nivel": "LARANJA",
-   "temp_max": 28.7,
-   "onda_max": 1.56
+   "temp_max": 29.1,
+   "onda_max": 1.62
   },
   {
    "data": "2027-01-04",
    "obm": "DBM 4/M",
    "cidade": "Rio de Janeiro",
-   "previsto": 3.0,
+   "previsto": 5.0,
    "nivel": "AMARELO",
-   "temp_max": 29.0,
-   "onda_max": 1.62
+   "temp_max": 28.9,
+   "onda_max": 1.7
   },
   {
    "data": "2027-01-05",
    "obm": "DBM 4/M",
    "cidade": "Rio de Janeiro",
-   "previsto": 0.9,
-   "nivel": "VERDE",
-   "temp_max": 29.4,
-   "onda_max": 1.5
+   "previsto": 2.0,
+   "nivel": "AMARELO",
+   "temp_max": 29.5,
+   "onda_max": 1.52
   },
   {
    "data": "2027-01-06",
    "obm": "DBM 4/M",
    "cidade": "Rio de Janeiro",
-   "previsto": 0.9,
-   "nivel": "VERDE",
-   "temp_max": 30.5,
-   "onda_max": 1.1
+   "previsto": 2.0,
+   "nivel": "AMARELO",
+   "temp_max": 31.9,
+   "onda_max": 1.16
   },
   {
    "data": "2027-01-07",
@@ -1136,35 +1127,35 @@
    "cidade": "Rio de Janeiro",
    "previsto": 1.6,
    "nivel": "AMARELO",
-   "temp_max": 28.3,
-   "onda_max": 1.44
+   "temp_max": 28.6,
+   "onda_max": 1.28
   },
   {
-   "data": "2027-01-01",
-   "obm": "DBM 5/M",
+   "data": "2027-01-08",
+   "obm": "DBM 4/M",
    "cidade": "Rio de Janeiro",
-   "previsto": 0.1,
-   "nivel": "VERDE",
-   "temp_max": 33.1,
-   "onda_max": 0.7
+   "previsto": 2.1,
+   "nivel": "AMARELO",
+   "temp_max": 29.0,
+   "onda_max": 1.24
   },
   {
    "data": "2027-01-02",
-   "obm": "DBM 5/M",
-   "cidade": "Rio de Janeiro",
-   "previsto": 0.1,
-   "nivel": "VERDE",
-   "temp_max": 32.4,
-   "onda_max": 0.84
-  },
-  {
-   "data": "2027-01-03",
    "obm": "DBM 5/M",
    "cidade": "Rio de Janeiro",
    "previsto": 0.2,
    "nivel": "VERDE",
-   "temp_max": 31.9,
-   "onda_max": 1.06
+   "temp_max": 31.7,
+   "onda_max": 0.9
+  },
+  {
+   "data": "2027-01-03",
+   "obm": "DBM 5/M",
+   "cidade": "Rio de Janeiro",
+   "previsto": 0.1,
+   "nivel": "VERDE",
+   "temp_max": 31.6,
+   "onda_max": 1.12
   },
   {
    "data": "2027-01-04",
@@ -1172,8 +1163,8 @@
    "cidade": "Rio de Janeiro",
    "previsto": 0.1,
    "nivel": "VERDE",
-   "temp_max": 33.0,
-   "onda_max": 1.14
+   "temp_max": 32.9,
+   "onda_max": 1.26
   },
   {
    "data": "2027-01-05",
@@ -1181,89 +1172,98 @@
    "cidade": "Rio de Janeiro",
    "previsto": 0.1,
    "nivel": "VERDE",
-   "temp_max": 33.2,
-   "onda_max": 1.04
+   "temp_max": 33.6,
+   "onda_max": 1.08
   },
   {
    "data": "2027-01-06",
    "obm": "DBM 5/M",
    "cidade": "Rio de Janeiro",
-   "previsto": 0.0,
+   "previsto": 0.1,
    "nivel": "VERDE",
-   "temp_max": 31.7,
-   "onda_max": 0.76
+   "temp_max": 31.4,
+   "onda_max": 0.86
   },
   {
    "data": "2027-01-07",
    "obm": "DBM 5/M",
    "cidade": "Rio de Janeiro",
-   "previsto": 0.1,
+   "previsto": 0.0,
    "nivel": "VERDE",
-   "temp_max": 28.4,
-   "onda_max": 1.06
+   "temp_max": 28.9,
+   "onda_max": 1.0
   },
   {
-   "data": "2027-01-01",
-   "obm": "DBM 6/5",
-   "cidade": "Campos dos Goytacazes",
-   "previsto": 4.0,
-   "nivel": "LARANJA",
-   "temp_max": 32.4,
-   "onda_max": 1.38
+   "data": "2027-01-08",
+   "obm": "DBM 5/M",
+   "cidade": "Rio de Janeiro",
+   "previsto": 0.1,
+   "nivel": "VERDE",
+   "temp_max": 29.4,
+   "onda_max": 0.92
   },
   {
    "data": "2027-01-02",
    "obm": "DBM 6/5",
    "cidade": "Campos dos Goytacazes",
-   "previsto": 2.2,
+   "previsto": 2.7,
    "nivel": "LARANJA",
-   "temp_max": 30.2,
-   "onda_max": 1.26
+   "temp_max": 30.9,
+   "onda_max": 1.28
   },
   {
    "data": "2027-01-03",
    "obm": "DBM 6/5",
    "cidade": "Campos dos Goytacazes",
-   "previsto": 3.3,
+   "previsto": 4.6,
    "nivel": "LARANJA",
-   "temp_max": 29.0,
-   "onda_max": 1.52
+   "temp_max": 30.7,
+   "onda_max": 1.54
   },
   {
    "data": "2027-01-04",
    "obm": "DBM 6/5",
    "cidade": "Campos dos Goytacazes",
-   "previsto": 0.9,
+   "previsto": 0.8,
    "nivel": "VERDE",
-   "temp_max": 30.0,
-   "onda_max": 1.72
+   "temp_max": 30.4,
+   "onda_max": 1.82
   },
   {
    "data": "2027-01-05",
    "obm": "DBM 6/5",
    "cidade": "Campos dos Goytacazes",
-   "previsto": 1.2,
+   "previsto": 1.0,
    "nivel": "AMARELO",
-   "temp_max": 31.4,
-   "onda_max": 1.6
+   "temp_max": 30.8,
+   "onda_max": 1.62
   },
   {
    "data": "2027-01-06",
    "obm": "DBM 6/5",
    "cidade": "Campos dos Goytacazes",
-   "previsto": 1.1,
-   "nivel": "AMARELO",
-   "temp_max": 30.4,
-   "onda_max": 1.4
+   "previsto": 0.9,
+   "nivel": "VERDE",
+   "temp_max": 32.9,
+   "onda_max": 1.3
   },
   {
    "data": "2027-01-07",
    "obm": "DBM 6/5",
    "cidade": "Campos dos Goytacazes",
-   "previsto": 0.7,
+   "previsto": 0.8,
    "nivel": "VERDE",
-   "temp_max": 27.5,
-   "onda_max": 1.44
+   "temp_max": 32.0,
+   "onda_max": 1.22
+  },
+  {
+   "data": "2027-01-08",
+   "obm": "DBM 6/5",
+   "cidade": "Campos dos Goytacazes",
+   "previsto": 1.2,
+   "nivel": "AMARELO",
+   "temp_max": 29.1,
+   "onda_max": 1.4
   }
  ]
 }
